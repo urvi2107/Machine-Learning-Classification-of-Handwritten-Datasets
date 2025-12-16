@@ -1,0 +1,8 @@
+un212/test.ipynb
+un212/verify_modules.py
+un212/solution.ipynb
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.weights.h5
