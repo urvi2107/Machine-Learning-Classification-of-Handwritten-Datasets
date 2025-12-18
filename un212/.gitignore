@@ -1,0 +1,27 @@
+# Data
+
+# Models and Weights
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Temporary and Scratch Files
+*.pkl
+*.npy
+un212/test.ipynb
+un212/solution.ipynb
+un212/test_carla.ipynb
+un212/verify_modules.py
+un212/update_notebook.py
+un212/update_notebook_structure.py
+un212/inspect_*.py
+un212/compare_datasets.py
+
+# System
+.DS_Store
+Screenshot*.png
+
+# Ensure main solution notebook is tracked
+!un212/solution.ipynb
