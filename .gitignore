@@ -1,0 +1,34 @@
+# Data
+un212/cifar-10-batches-py/
+
+# Models and Weights
+*.keras
+*.weights.h5
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Temporary and Scratch Files
+*.pkl
+*.npy
+*.pdf
+un212/test.ipynb
+un212/solution.ipynb
+un212/test_carla.ipynb
+un212/verify_modules.py
+un212/update_notebook.py
+un212/update_notebook_structure.py
+un212/inspect_*.py
+un212/compare_datasets.py
+un212/q5_test.py
+un212/q6_test.py
+un212/solution.ipynb
+
+# System
+.DS_Store
+Screenshot*.png
+
+# Exclusions (Keep these tracked)
+!un212/new_solution.ipynb
