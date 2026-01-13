@@ -18,6 +18,14 @@ un212/update_notebook.py
 un212/update_notebook_structure.py
 un212/inspect_*.py
 un212/compare_datasets.py
+un212/q5_test.py
+un212/q6_test.py
+un212/solution.ipynb
+un212/update_notebook_structure.py
+un212/update_notebook.ipynb
+un212/inspect_*.py
+un212/compare_datasets.py
+
 
 # System
 .DS_Store
