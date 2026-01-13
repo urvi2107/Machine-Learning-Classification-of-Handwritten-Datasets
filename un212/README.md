@@ -6,8 +6,7 @@ This repository contains the coursework solutions for the M1 module.
 
 The project is organized into the `un212` directory, which contains the source code and notebooks.
 
-- `un212/q1.py`: Hyperparameter tuning using Optuna.
-- `un212/q2.py`, `un212/q3.py`, etc.: Solutions for respective questions, imported into the notebook.
+- `un212/q1.py`, `un212/q2.py`, `un212/q3.py`, etc.: Solutions for respective questions, imported into the notebook.
 - `un212/new_solution.ipynb`: Main notebook for results and visualization.
 
 ## Installation
